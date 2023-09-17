@@ -1,5 +1,4 @@
 ## Text Analytics 컨테이너 배포 및 실행 - 1번
-* 아래의 이미지로 설정하도록 한다. 이미지 확인
-> mcr.microsoft.com/azure-cognitive-services/textanalytics/language:1.1.013570001-amd64
+- 메모리 12GB 변경, Eula 변수 보안으로 표시 `아니오` 사용
 
-![image](https://github.com/MicrosoftLearningKorea/AI-102-AIEngineer/assets/24690076/96d7ff1e-0dcd-4221-98cf-5aa3dd251d8e)
+![image](https://github.com/MicrosoftLearningKorea/AI-102-AIEngineer.ko-kr/assets/46511987/786a7bf0-1846-47c2-9dea-59cdba4d7283)
